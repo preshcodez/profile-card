@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <title>Frontend Mentor | Profile card component</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class=" w-full sm:max-w-[1440px] bg-[var(--600)] bg-[url('images/bg-pattern-top.svg'),url('images/bg-pattern-bottom.svg')] bg-no-repeat bg-[position:right_50vw_bottom_35vh,left_45vw_top_52vh] bg-[size:700px_700px] relative font-kumbh">
+  <div class=" sm:w-[960px] mx-auto flex items-center justify-content py-[150px] relative ">
+    <div class="flex flex-col w-[400px] items-center justify-center bg-[var(--100)] text-center rounded-[15px] mx-auto">
+      <div class="">
+        <img src="images/bg-pattern-card.svg" alt="pattern-card" class="w-[400px] rounded-tl-[15px] rounded-tr-[15px] block">
+      </div>
+      <div class="relative text-center">
+        <div class="relative top-[-60px] left-[0]">
+          <div class="">
+            <img src="images/image-victor.jpg" alt="" class="mx-auto mb-[10px] rounded-[100%] w-[100px">
+          </div>
+          <div class="flex items-center justify-center gap-[10px]">
+            <h4 class="font-bold text-[18px] sm:text-[]">Victor Crest</h4>
+            <p class="font-normal text-[var(--Gray500)] ">26</p>
+          </div>
+          <p class="font-normal text-[var(--Gray500)] pb-6"> London</p>
+          <hr class="w-[400px] text-[var(--Gray500)]">
+          <div class="flex items-center justify-center gap-[30px] pt-[30px]">
+            <div>
+              <h4 class="font-bold text-[20px] sm:text-[]">80K</h4>
+              <p class="text-[12px] font-normal text-[var(--Gray500)] tracking-[0.12em]">Followers</p>
+            </div>
+            <div>
+              <h4 class="font-bold text-[20px] sm:text-[]">803K</h4>
+              <p class="text-[12px] font-normal text-[var(--Gray500)] tracking-[0.12em]">Likes</p>
+            </div>
+            <div>
+              <h4 class="font-bold text-[20px] sm:text-[]">1.4K</h4>
+              <p class="text-[12px] font-normal text-[var(--Gray500)] tracking-[0.12em]">Photos</p>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</body>
+</html>

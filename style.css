@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght,YOPQ@100..900,300&display=swap');
+
+
+
+:root{
+    /* ### Primary Blue  */
+    --600:hsl(185, 75%, 39%) ;
+    --Navy950: hsl(229, 23%, 23%);
+    --Gray500: hsl(227, 10%, 46%);
+    /* ### Neutral Gray  */
+    --100: hsl(225, 10%, 92%);
+}
+
+
+
